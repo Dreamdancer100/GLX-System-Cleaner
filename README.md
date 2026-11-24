@@ -21,6 +21,58 @@
 
 ---
 
+## 📖 About GLX System Cleaner
+
+### Free up space, with preview
+
+Over time every Windows PC collects a lot of junk: temporary files, browser caches, leftovers of Windows updates, old logs, error reports and crash dumps. GLX System Cleaner finds all of it and cleans it up, in a way that lets you see what is happening at all times.
+
+### Look first, then delete
+
+A click on "Scan" shows how much space each area takes. Nothing is deleted yet. In the preview you see every single file with folder, size and date and keep files simply by removing the tick. Only after you confirm is anything cleaned up. At the end you see how much space has been freed.
+
+### What GLX System Cleaner cleans
+
+Temporary files of the user and of Windows, only from a minimum age you set yourself. Plus the recycle bin on all drives, thumbnails, Internet Explorer, log files, error reports and crash dumps, Windows Update leftovers, delivery optimisation, prefetch, the graphics shader cache and the component store (WinSxS).
+
+### Browsers the way you want
+
+For Edge, Chrome, Firefox, Brave, Opera and Vivaldi you choose at the gear of each card what gets deleted: cache, cookies, history and download list, last session, with Firefox also form data. Out of the box only the cache is on. Bookmarks and saved passwords always stay. If a browser is open, only what it is using is skipped.
+
+### Spam and trash of GLX Mail
+
+If you like, GLX System Cleaner empties spam and trash of your accounts in GLX Mail for Windows and of your mailboxes on a GLX Mail Server. For the server you enter address, user and password once in the settings. Only mails older than set are deleted, drafts and sent always stay.
+
+### Locked files at the next start
+
+Some files are in use and cannot be deleted. GLX System Cleaner queues them, and Windows deletes them at the next start. The queued entries can be withdrawn at any time.
+
+### Large and duplicate files
+
+Find the largest files on a drive or in a folder and see at once where your space goes. Duplicate files are compared byte by byte, not just by name. "Tick copies" keeps the original in every group. Everything you throw away goes to the recycle bin, so you can get it back.
+
+### Startup and program leftovers
+
+Switch programs that start with Windows off and on again with one click, without deleting anything. So Windows is ready faster. Program leftovers shows folders of programs that were uninstalled long ago, with size and last use.
+
+### Clean up automatically
+
+With the schedule GLX System Cleaner cleans up daily, weekly, monthly or at sign-in on its own, even when the program is closed. It only empties the recycle bin if you explicitly switch that on.
+
+### Safe and honest
+
+No registry cleaning and no scare messages. Your own exclusions protect folders that should never be touched. Links to other folders are never followed.
+
+### Beautiful and simple
+
+12 designs, German and English, help right in the program with search, a setup wizard at the first start and a tray icon with quick functions. Updates are digitally signed and come via glx-tools.de.
+
+### Trial and activation
+
+You can use all features free for 14 days. After that scan, preview and search keep working, and cleaning up needs the full version. After purchase you receive a GLX token by email, enter it under Settings > Licence, and everything is activated at once.
+
+---
+
 ## 📸 Overview & Screenshots
 
 ### 1️⃣ Main window

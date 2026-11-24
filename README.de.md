@@ -21,6 +21,58 @@
 
 ---
 
+## 📖 Über GLX System Cleaner
+
+### Platz schaffen, mit Vorschau
+
+Mit der Zeit sammelt sich auf jedem Windows-PC eine Menge Datenmüll an: temporäre Dateien, Zwischenspeicher der Browser, Reste von Windows-Updates, alte Protokolle, Fehlerberichte und Absturzabbilder. GLX System Cleaner findet all das und räumt es auf, und zwar so, dass du jederzeit siehst, was passiert.
+
+### Erst ansehen, dann löschen
+
+Ein Klick auf "Scannen" zeigt dir für jeden Bereich, wie viel Platz dort belegt ist. Gelöscht wird dabei noch nichts. In der Vorschau siehst du jede einzelne Datei mit Ordner, Größe und Datum und behältst Dateien, indem du einfach den Haken wegnimmst. Erst nach deiner Bestätigung wird aufgeräumt. Am Ende siehst du, wie viel Platz frei geworden ist.
+
+### Das räumt GLX System Cleaner auf
+
+Temporäre Dateien von Benutzer und Windows, und zwar erst ab einem Mindestalter, das du selbst einstellst. Dazu der Papierkorb auf allen Laufwerken, Miniaturansichten, der Internet Explorer, Protokolldateien, Fehlerberichte und Speicherabbilder nach Abstürzen, Windows-Update-Reste, die Übermittlungsoptimierung, Prefetch, der Grafik-Shader-Cache und der Komponentenspeicher (WinSxS).
+
+### Browser nach deinen Wünschen
+
+Für Edge, Chrome, Firefox, Brave, Opera und Vivaldi wählst du am Zahnrad jeder Karte, was gelöscht wird: Cache, Cookies, Verlauf und Download-Liste, letzte Sitzung, bei Firefox auch Formulardaten. Ab Werk ist nur der Cache an. Lesezeichen und gespeicherte Passwörter bleiben immer. Ist ein Browser gerade offen, wird nur übersprungen, was er benutzt.
+
+### Spam und Papierkorb von GLX Mail
+
+GLX System Cleaner leert auf Wunsch Spam und Papierkorb deiner Konten in GLX Mail für Windows und deiner Postfächer auf einem GLX Mail Server. Für den Server trägst du Adresse, Benutzer und Passwort einmal in den Einstellungen ein. Gelöscht werden nur Mails, die älter sind als eingestellt, Entwürfe und Gesendet bleiben immer.
+
+### Gesperrte Dateien beim nächsten Start
+
+Manche Dateien sind gerade in Benutzung und lassen sich nicht löschen. GLX System Cleaner merkt sie vor, und Windows löscht sie beim nächsten Start. Die Vormerkungen lassen sich jederzeit zurücknehmen.
+
+### Große und doppelte Dateien
+
+Finde die größten Dateien auf einem Laufwerk oder in einem Ordner und sieh sofort, wo dein Platz bleibt. Doppelte Dateien werden Byte für Byte verglichen, nicht nur nach dem Namen. Mit "Kopien anhaken" bleibt in jeder Gruppe das Original stehen. Alles, was du wegwirfst, kommt in den Papierkorb, du kannst es also zurückholen.
+
+### Autostart und Programmreste
+
+Schalte Programme, die mit Windows starten, mit einem Klick aus und wieder ein, ohne etwas zu löschen. So ist Windows schneller bereit. Programmreste zeigt dir Ordner von Programmen, die längst deinstalliert sind, mit Größe und letzter Nutzung.
+
+### Automatisch aufräumen
+
+Mit dem Zeitplan räumt GLX System Cleaner täglich, wöchentlich, monatlich oder bei der Anmeldung von selbst auf, auch wenn das Programm geschlossen ist. Den Papierkorb leert er dabei nur, wenn du es ausdrücklich einschaltest.
+
+### Sicher und ehrlich
+
+Keine Registry-Reinigung und keine Panikmeldungen. Eigene Ausnahmen schützen Ordner, die nie angefasst werden sollen. Verknüpfungen auf andere Ordner werden nie verfolgt.
+
+### Schön und einfach
+
+12 Designs, Deutsch und Englisch, Hilfe direkt im Programm mit Suche, ein Einrichtungs-Assistent beim ersten Start und ein Symbol im Infobereich mit Schnellfunktionen. Updates kommen digital unterschrieben über glx-tools.de.
+
+### Testen und freischalten
+
+14 Tage lang kannst du alle Funktionen kostenlos nutzen. Danach gehen Scannen, Vorschau und die Suche weiter, zum Aufräumen brauchst du die Vollversion. Nach dem Kauf bekommst du einen GLX-Token per E-Mail, trägst ihn unter Einstellungen > Lizenz ein, und alles ist sofort freigeschaltet.
+
+---
+
 ## 📸 Überblick & Screenshots
 
 ### 1️⃣ Hauptfenster
