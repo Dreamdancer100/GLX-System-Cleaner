@@ -116,6 +116,101 @@ Keine Registry-Reinigung und keine Panikmeldungen. Eigene Ausnahmen schützen Or
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+GLX System Cleaner kennt **21 Bereiche** zum Aufräumen in drei Gruppen, dazu **4 Werkzeuge** (Große Dateien, Doppelte Dateien, Autostart, Programmreste) und einen **Zeitplan**. Beim Scannen wird nie etwas gelöscht, erst nach deiner Bestätigung.
+
+### 🪟 Windows (7 Bereiche)
+
+| Bereich | Was gelöscht wird |
+|---|---|
+| Temporäre Dateien (Benutzer) | dein Temp-Ordner, erst ab einstellbarem Mindestalter: sofort, 1 Stunde, 1 Tag (Vorgabe), 3 Tage oder 1 Woche |
+| Temporäre Dateien (Windows) | Windows\Temp, mit demselben Mindestalter (Administratorrechte) |
+| Papierkorb | auf allen Laufwerken |
+| Miniaturansichten | Miniatur- und Symbol-Zwischenspeicher des Explorers |
+| Internet Explorer (Windows) | Zwischenspeicher von Windows-Apps und Internet Explorer, am Zahnrad auch Cookies und Verlauf |
+| Windows-Update-Reste | heruntergeladene Update-Dateien (Administratorrechte) |
+| Übermittlungsoptimierung | Zwischenspeicher der Update-Verteilung (Administratorrechte) |
+
+### ⚙️ System (6 Bereiche)
+
+| Bereich | Was gelöscht wird |
+|---|---|
+| Protokolldateien | Windows-Protokolle älter als 7 Tage |
+| Fehlerberichte | gesammelte Windows-Fehlerberichte |
+| Speicherabbilder | MEMORY.DMP, Minidumps, Kernel-Berichte und Absturzabbilder von Programmen |
+| Prefetch | Startbeschleuniger-Dateien (ab Werk aus) |
+| Shader-Cache | DirectX sowie NVIDIA, AMD und Intel (ab Werk aus) |
+| Komponentenspeicher (WinSxS) | räumt Windows selbst auf, ab Werk aus, läuft nie im Zeitplan |
+
+### 🌐 Browser und E-Mail (8 Bereiche)
+
+- **6 Browser:** Edge, Chrome, Firefox, Brave, Opera (auch Opera GX) und Vivaldi, jeweils alle Profile.
+- Am **Zahnrad** jeder Karte (oder per Rechtsklick) wählst du, was weg soll:
+
+| Auswahl | Edge, Chrome, Brave, Opera, Vivaldi | Firefox |
+|---|---|---|
+| Cache (ab Werk an) | ✅ | ✅ |
+| Cookies | ✅ | ✅ |
+| Verlauf und Download-Liste | ✅ | ✅ |
+| Letzte Sitzung (offene Tabs) | ✅ | ✅ |
+| Formulardaten | – | ✅ |
+
+- Lesezeichen und gespeicherte Passwörter bleiben immer. Ist ein Browser offen, wird nur übersprungen, was er gerade benutzt.
+- **GLX Mail:** Spam und Papierkorb deiner Konten in GLX Mail für Windows.
+- **GLX Mail Server:** Spam und Papierkorb deiner Postfächer auf deinem eigenen GLX Mail Server. Zugang mit Adresse, Benutzer und Passwort (mit Windows verschlüsselt gespeichert), Verbindungstest, auf Wunsch eigenes Zertifikat für Server im Heimnetz.
+- Bei beiden Mail-Bereichen wählst du das Mindestalter: alle Mails, 3, 7 (Vorgabe), 14, 30 oder 90 Tage. Entwürfe und Gesendet bleiben immer.
+
+### 🧰 Werkzeuge
+
+| Werkzeug | Was es macht |
+|---|---|
+| Große Dateien | größte Dateien eines Laufwerks oder Ordners, ab 100 MB, 250 MB, 500 MB, 1 GB oder 4 GB |
+| Doppelte Dateien | Vergleich nach Größe, Anfang und ganzem Inhalt (SHA-256), ab 100 KB, 1 MB, 10 MB oder 100 MB, "Kopien anhaken" lässt die älteste Datei stehen |
+| Autostart | Run-Schlüssel (Benutzer, alle Benutzer, 32 Bit) und Autostart-Ordner, ein- und ausschalten wie im Task-Manager, ohne etwas zu löschen, verwaiste Einträge werden erkannt |
+| Programmreste | Ordner in Programme, ProgramData und AppData ohne passendes installiertes Programm, Dienst oder Autostart und 30 Tage unbenutzt |
+
+Was du bei Großen Dateien, Doppelten Dateien und Programmresten wegwirfst, landet im **Papierkorb** und lässt sich zurückholen.
+
+### ⏰ Zeitplan
+
+- **Täglich, wöchentlich (Wochentag), monatlich (Tag 1 bis 28) oder bei der Anmeldung** (10 Minuten danach), jeweils mit Uhrzeit.
+- Läuft über die Windows-Aufgabenplanung, auch wenn das Programm geschlossen ist, verpasste Läufe werden nachgeholt.
+- Eigene Auswahl "Was soll der Zeitplan aufräumen?" oder "Wie bei Aufräumen", Papierkorb nur, wenn du ihn ausdrücklich einschaltest.
+- Anzeige beim Lauf: kleines Fenster unten rechts und danach Auswertung in der Mitte, nur das kleine Fenster oder nichts. Knopf "Jetzt testen", nächster Lauf wird angezeigt.
+
+### 🛡️ Sicherheit
+
+- Vorschau jeder Datei mit Ordner, Größe und Datum, Filter, einzelne Dateien abwählen.
+- Eigene **Ausnahmen** für Ordner, die nie angefasst werden.
+- Gesperrte Dateien werden für den **nächsten Windows-Start** vorgemerkt, Vormerkungen lassen sich zurücknehmen.
+- Verknüpfungen auf andere Ordner (Junctions, Symlinks) werden nie verfolgt, keine Registry-Reinigung.
+- Ordner, in denen gerade ein anderes Programm arbeitet, bleiben unberührt, zum Beispiel Bauordner vom GLX Installer Builder.
+
+### 🎨 Bedienung und Einstellungen
+
+- **12 Designs:** GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast, im gleichen Stil wie GLX Partition.
+- **2 Sprachen:** Deutsch und Englisch.
+- **Ton am Ende:** 20 Töne zur Wahl oder kein Ton, mit Probehören.
+
+<details>
+<summary><b>Alle 20 Töne anzeigen</b></summary>
+
+Glocke, Dreiklang, Harfe, Xylophon, Marimba, Kristall, Tropfen, Vogel, Fanfare, Sanft, Wecker, Pling, Zwei Töne, Aufwärts, Abwärts, Kirchturm, Windspiel, Gong, Klingel, Melodie
+
+</details>
+
+- **Symbol im Infobereich** mit Menü: Öffnen, Jetzt scannen, Große Dateien, Doppelte Dateien, Zeitplan mit nächstem Lauf, Nach Updates suchen, Einstellungen, Hilfe, Beenden.
+- Mit Windows starten (still im Infobereich), Hauptfenster beim Windows-Start anzeigen, beim Schließen im Infobereich weiterlaufen.
+- Einrichtungs-Assistent beim ersten Start, Hilfe im Programm mit Suche, Startbildschirm mit echtem Ladefortschritt.
+- Updates digital unterschrieben über glx-tools.de, Suche jede Stunde, alle 6 Stunden, einmal am Tag oder nur beim Start.
+- 14 Tage Testzeit mit allen Funktionen, danach weiter scannen und ansehen, zum Aufräumen braucht es die Vollversion (GLX-Token).
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Windows 10 oder Windows 11 (64 Bit)

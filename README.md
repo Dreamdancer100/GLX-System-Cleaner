@@ -116,6 +116,101 @@ You can use all features free for 14 days. After that scan, preview and search k
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+GLX System Cleaner knows **21 clean-up areas** in three groups, plus **4 tools** (Large files, Duplicate files, Startup, Program leftovers) and a **schedule**. Scanning never deletes anything, cleaning only starts after you confirm.
+
+### 🪟 Windows (7 areas)
+
+| Area | What is deleted |
+|---|---|
+| Temporary files (user) | your Temp folder, only above an adjustable minimum age: immediately, 1 hour, 1 day (default), 3 days or 1 week |
+| Temporary files (Windows) | Windows\Temp, with the same minimum age (administrator rights) |
+| Recycle bin | on all drives |
+| Thumbnails | Explorer thumbnail and icon caches |
+| Internet Explorer (Windows) | cache of Windows apps and Internet Explorer, cookies and history via the gear |
+| Windows Update leftovers | downloaded update files (administrator rights) |
+| Delivery Optimization | cache of update distribution (administrator rights) |
+
+### ⚙️ System (6 areas)
+
+| Area | What is deleted |
+|---|---|
+| Log files | Windows logs older than 7 days |
+| Error reports | collected Windows error reports |
+| Memory dumps | MEMORY.DMP, minidumps, kernel reports and program crash dumps |
+| Prefetch | startup accelerator files (off by default) |
+| Shader cache | DirectX plus NVIDIA, AMD and Intel (off by default) |
+| Component store (WinSxS) | cleaned up by Windows itself, off by default, never part of the schedule |
+
+### 🌐 Browsers and e-mail (8 areas)
+
+- **6 browsers:** Edge, Chrome, Firefox, Brave, Opera (including Opera GX) and Vivaldi, all profiles each.
+- With the **gear** on each card (or a right-click) you choose what goes:
+
+| Option | Edge, Chrome, Brave, Opera, Vivaldi | Firefox |
+|---|---|---|
+| Cache (on by default) | ✅ | ✅ |
+| Cookies | ✅ | ✅ |
+| History and download list | ✅ | ✅ |
+| Last session (open tabs) | ✅ | ✅ |
+| Form data | – | ✅ |
+
+- Bookmarks and saved passwords always stay. If a browser is open, only what it is using right now is skipped.
+- **GLX Mail:** spam and trash of your accounts in GLX Mail for Windows.
+- **GLX Mail Server:** spam and trash of your mailboxes on your own GLX Mail Server. Access with address, user and password (stored encrypted by Windows), connection test, optional self-signed certificate for servers in your home network.
+- For both mail areas you choose the minimum age: all e-mails, 3, 7 (default), 14, 30 or 90 days. Drafts and sent e-mails always stay.
+
+### 🧰 Tools
+
+| Tool | What it does |
+|---|---|
+| Large files | largest files of a drive or folder, from 100 MB, 250 MB, 500 MB, 1 GB or 4 GB |
+| Duplicate files | compares size, beginning and full content (SHA-256), from 100 KB, 1 MB, 10 MB or 100 MB, "Tick copies" keeps the oldest file |
+| Startup | Run keys (user, all users, 32-bit) and startup folders, switch on and off like in Task Manager without deleting anything, orphaned entries are detected |
+| Program leftovers | folders in Program Files, ProgramData and AppData without a matching installed program, service or startup entry and unused for 30 days |
+
+Whatever you throw away in Large files, Duplicate files and Program leftovers goes to the **recycle bin** and can be restored.
+
+### ⏰ Schedule
+
+- **Daily, weekly (weekday), monthly (day 1 to 28) or at sign-in** (10 minutes after), each with a time.
+- Runs via the Windows Task Scheduler, even when the program is closed, missed runs are made up.
+- Own selection "What should the schedule clean?" or "Same as Clean up", recycle bin only if you switch it on explicitly.
+- Display while running: small window at the bottom right and then a summary in the middle, only the small window, or nothing. "Test now" button, next run is shown.
+
+### 🛡️ Safety
+
+- Preview of every file with folder, size and date, filter, untick single files.
+- Your own **exclusions** for folders that are never touched.
+- Locked files are marked for the **next Windows start**, marks can be withdrawn.
+- Links to other folders (junctions, symlinks) are never followed, no registry cleaning.
+- Folders in which another program is currently working stay untouched, for example build folders of GLX Installer Builder.
+
+### 🎨 Handling and settings
+
+- **12 themes:** GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast, in the same style as GLX Partition.
+- **2 languages:** German and English.
+- **Sound at the end:** 20 sounds or no sound, with preview.
+
+<details>
+<summary><b>Show all 20 sounds</b></summary>
+
+Bell, Triad, Harp, Xylophone, Marimba, Crystal, Drop, Bird, Fanfare, Gentle, Alarm clock, Ping, Two tones, Rising, Falling, Church bell, Wind chime, Gong, Door chime, Melody
+
+</details>
+
+- **Notification area icon** with menu: Open, Scan now, Large files, Duplicate files, Schedule with next run, Check for updates, Settings, Help, Quit.
+- Start with Windows (quietly in the notification area), show main window at Windows start, keep running in the notification area when closed.
+- Setup assistant at first start, built-in help with search, splash screen with real loading progress.
+- Digitally signed updates via glx-tools.de, check every hour, every 6 hours, once a day or only at start.
+- 14-day trial with all features, afterwards scanning and viewing keep working, cleaning needs the full version (GLX token).
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)
